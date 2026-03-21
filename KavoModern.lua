@@ -249,6 +249,7 @@ function Kavo.CreateLib(kavName, themeList)
 	ScreenGui2.Name = "ToggleGui"
 	ScreenGui2.Parent = pGui
 	ScreenGui2.ResetOnSpawn = false
+	ScreenGui2.IgnoreGuiInset = true
 	ToggleButton.Name = "ToggleKavo"
 	ToggleButton.Text = "Toggle"
 	
